@@ -1,0 +1,19 @@
+:root {
+  color-scheme: dark;
+  --color-background: #030512;
+  --color-surface: #111629;
+  --color-surface-raised: #191e35;
+  --color-text: #f3f4fc;
+  --color-muted: #adb3ce;
+  --color-border: #30364f;
+  --color-purple: #bb65ff;
+  --color-blue: #627aff;
+  --color-cyan: #18d4ef;
+  --color-focus: #6ce7ff;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --radius-small: 0.75rem;
+  --radius-medium: 1.25rem;
+  --radius-pill: 999px;
+  --content-width: 1280px;
+  --motion-duration: 180ms;
+}

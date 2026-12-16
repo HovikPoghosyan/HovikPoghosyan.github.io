@@ -1,0 +1,11 @@
+.scene { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.nebula { position: absolute; inset: -15% -12% 0 25%; background: radial-gradient(ellipse at 70% 38%, #1148d54d, transparent 34%), radial-gradient(ellipse at 45% 57%, #8000ff38, transparent 35%), radial-gradient(ellipse at 88% 70%, #00b4ff26, transparent 34%); filter: blur(24px); transform: rotate(-20deg); }
+.stars { position: absolute; inset: 0; opacity: 0.5; background-image: radial-gradient(1px 1px at 14% 24%, #809bff 90%, transparent), radial-gradient(1px 1px at 66% 36%, #c5b9ff 90%, transparent), radial-gradient(1px 1px at 34% 78%, #427dff 90%, transparent); background-size: 167px 193px, 241px 277px, 319px 227px; mask-image: linear-gradient(90deg, transparent, #000 55%); }
+.planet { position: absolute; right: -23%; bottom: -48%; width: 92%; height: 55%; border-radius: 50%; background: radial-gradient(ellipse at 40% 0%, #1367d9 0%, #081433 25%, var(--color-background) 62%); border-top: 3px solid var(--color-cyan); box-shadow: 0 -4px 25px #24baff80, 0 -24px 70px #3560ff33; transform: rotate(-14deg); }
+.horizon { position: absolute; right: -8%; bottom: 1%; width: 63%; height: 11%; border-top: 2px solid #408cff; border-radius: 50%; transform: rotate(-15deg); filter: drop-shadow(0 0 9px #00d5ff); opacity: 0.65; }
+.wave { position: absolute; bottom: -10%; left: -15%; width: 64%; height: 19%; border-top: 2px solid var(--color-purple); border-radius: 50%; box-shadow: 0 -7px 28px #9300ff38; transform: rotate(12deg); }
+.rock { position: absolute; width: 38px; aspect-ratio: 1; background: linear-gradient(130deg, #391d90, #090c23 45%, #1f1863); clip-path: polygon(26% 0, 74% 9%, 100% 46%, 82% 91%, 34% 100%, 0 61%, 7% 20%); opacity: 0.8; }
+.rockOne { top: 10%; right: 8%; transform: rotate(24deg); }
+.rockTwo { top: 24%; left: 46%; width: 27px; }
+.rockThree { bottom: 12%; left: 11%; width: 54px; transform: rotate(-14deg); }
+@media (max-width: 760px) { .nebula { inset: 25% -15% 0 -5%; } .rockOne { top: 53%; } .rockTwo { top: 58%; left: 8%; } .rockThree { bottom: 6%; } }
