@@ -1,7 +1,26 @@
-# Hovik Poghosyan
-### Frontend Engineer · React · Next.js · React Native · TypeScript
+<div align="center">
 
-> Building responsive web applications, from appointment booking and car rentals to document review tools for Life Sciences.
+<h1>Hovik Poghosyan</h1>
+<h3>Frontend Engineer · React · Next.js · React Native · TypeScript</h3>
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="52" height="52" alt="React logo" title="React" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" width="52" height="52" alt="Next.js logo" title="Next.js" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="52" height="52" alt="React Native logo" title="React Native" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="52" height="52" alt="TypeScript logo" title="TypeScript" />
+</p>
+
+<p><strong>React &nbsp; · &nbsp; Next.js &nbsp; · &nbsp; React Native &nbsp; · &nbsp; TypeScript</strong></p>
+<p>Responsive web applications · Healthcare &amp; Life Sciences · AI-assisted development</p>
+
+</div>
+
+---
+
+## About me
 
 Frontend Engineer with **1+ year of professional experience at EPAM Systems**, working across Healthcare, Life Sciences, and web application projects. I work with **React, Next.js, React Native, and TypeScript**, using **Redux Toolkit** for application state management.
 
@@ -9,7 +28,11 @@ My experience includes reusable UI components, role-based dashboards, authentica
 
 **Currently:** contributing to Life Sciences Accelerator solutions at EPAM, including tools for automated document review and regulated workflows.
 
-[Technical skills](#technical-skills) · [Experience](#experience) · [Education](#education) · [Certifications](#certifications) · [Training](#training) · [Languages](#languages)
+<div align="center">
+
+[Technical skills](#technical-skills) &nbsp; · &nbsp; [Experience](#experience) &nbsp; · &nbsp; [Education](#education) &nbsp; · &nbsp; [Certifications](#certifications) &nbsp; · &nbsp; [Training](#training) &nbsp; · &nbsp; [Languages](#languages)
+
+</div>
 
 ---
 
@@ -18,13 +41,13 @@ My experience includes reusable UI components, role-based dashboards, authentica
 | Area | Technologies & practices |
 | :--- | :--- |
 | **Languages & styling** | TypeScript, JavaScript / ECMAScript, HTML, CSS, Sass / SCSS, CSS Modules, Tailwind CSS |
-| **Frontend** | React, Next.js, React Router, Next.js App Router, responsive design, server-side rendering (SSR), static site generation (SSG) |
+| **Web frontend** | React, Next.js, React Router, Next.js App Router, responsive design, server-side rendering (SSR), static site generation (SSG) |
 | **State & APIs** | Redux, Redux Toolkit, React Redux, redux-persist, Axios, REST APIs, OpenAPI Specification |
 | **Testing & quality** | Jest, React Testing Library, Playwright, test-driven development, ESLint, Prettier, Clean Code |
 | **Authentication & security** | Authentication and authorization, protected routes, OAuth 2.0, Google reCAPTCHA, GDPR consent workflows, secure SDLC principles |
 | **Development tools** | Git, GitHub, Figma, Jira, Teamwork.com |
 | **Cloud foundations** | AWS Lambda, serverless architecture, cloud-native development, Google Cloud Platform |
-| **Additional technologies** | React Native, React Native Reanimated |
+| **Mobile frontend** | React Native, React Native Reanimated |
 
 ### AI & agentic development
 
@@ -103,7 +126,9 @@ Bachelor's degree · Faculty of Information and Telecommunication Technologies a
 
 ## Training
 
-### AI agents & enterprise tools
+<details>
+<summary><strong>AI agents & enterprise tools</strong> · 7 credentials</summary>
+
 
 | Credential | Issuer | Valid from |
 | :--- | :--- | :--- |
@@ -115,7 +140,11 @@ Bachelor's degree · Faculty of Information and Telecommunication Technologies a
 | Add Agents to Gemini | Google | 3 Sep 2026 |
 | Accelerate Development with Antigravity | Google | 30 Aug 2026 |
 
-### Frontend, APIs & cloud
+</details>
+
+<details>
+<summary><strong>Frontend, APIs & cloud</strong> · 5 credentials</summary>
+
 
 | Credential | Issuer | Valid from |
 | :--- | :--- | :--- |
@@ -125,13 +154,21 @@ Bachelor's degree · Faculty of Information and Telecommunication Technologies a
 | Learning Rest Apis | LinkedIn | 24 May 2026 |
 | Learning Next.Js | LinkedIn | 4 Mar 2026 |
 
-### Additional learning
+</details>
+
+<details>
+<summary><strong>Additional learning</strong> · 1 credential</summary>
+
 
 | Credential | Issuer | Valid from |
 | :--- | :--- | :--- |
 | Tackling Climate Risk: Tools, Scenarios, and Smart Decisions | LinkedIn | 28 May 2026 |
 
+</details>
+
 *All credentials were listed as active in the supplied records. Expiry dates were provided only for the two Google Partner Specialist certifications.*
+
+---
 
 ## Languages
 
