@@ -1,21 +1,21 @@
 {
   "files": {
-    "main.css": "/HovikPoghosyan/static/css/main.113bc385.css",
-    "main.js": "/HovikPoghosyan/static/js/main.8414a710.js",
-    "static/js/453.ad077015.chunk.js": "/HovikPoghosyan/static/js/453.ad077015.chunk.js",
-    "static/media/hovik-portrait.png": "/HovikPoghosyan/static/media/hovik-portrait.4fc3d2d7b47a7cf18935.png",
-    "static/media/react.svg": "/HovikPoghosyan/static/media/react.4e0c97009b885bfa75c5412262a46f5f.svg",
-    "static/media/nodejs.svg": "/HovikPoghosyan/static/media/nodejs.3eb147b0e1b7a5455b9bf254bc5884af.svg",
-    "static/media/typescript.svg": "/HovikPoghosyan/static/media/typescript.8d9549db1a0f5d73a35aa5dab48a09f9.svg",
-    "index.html": "/HovikPoghosyan/index.html",
-    "static/media/git.svg": "/HovikPoghosyan/static/media/git.c08353563539c6459b353f29d8dd7bf2.svg",
-    "static/media/nextjs.svg": "/HovikPoghosyan/static/media/nextjs.2eee3ad3059ff52c5e34c5249e2da540.svg",
-    "main.113bc385.css.map": "/HovikPoghosyan/static/css/main.113bc385.css.map",
-    "main.8414a710.js.map": "/HovikPoghosyan/static/js/main.8414a710.js.map",
-    "453.ad077015.chunk.js.map": "/HovikPoghosyan/static/js/453.ad077015.chunk.js.map"
+    "main.css": "/static/css/main.113bc385.css",
+    "main.js": "/static/js/main.c8dd34d6.js",
+    "static/js/453.ad077015.chunk.js": "/static/js/453.ad077015.chunk.js",
+    "static/media/hovik-portrait.png": "/static/media/hovik-portrait.4fc3d2d7b47a7cf18935.png",
+    "static/media/react.svg": "/static/media/react.4e0c97009b885bfa75c5412262a46f5f.svg",
+    "static/media/nodejs.svg": "/static/media/nodejs.3eb147b0e1b7a5455b9bf254bc5884af.svg",
+    "static/media/typescript.svg": "/static/media/typescript.8d9549db1a0f5d73a35aa5dab48a09f9.svg",
+    "static/media/git.svg": "/static/media/git.c08353563539c6459b353f29d8dd7bf2.svg",
+    "index.html": "/index.html",
+    "static/media/nextjs.svg": "/static/media/nextjs.2eee3ad3059ff52c5e34c5249e2da540.svg",
+    "main.113bc385.css.map": "/static/css/main.113bc385.css.map",
+    "main.c8dd34d6.js.map": "/static/js/main.c8dd34d6.js.map",
+    "453.ad077015.chunk.js.map": "/static/js/453.ad077015.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.113bc385.css",
-    "static/js/main.8414a710.js"
+    "static/js/main.c8dd34d6.js"
   ]
 }
