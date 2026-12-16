@@ -1,9 +1,9 @@
 # Hovik Poghosyan
-### Frontend Engineer · React & TypeScript
+### Frontend Engineer · React · Next.js · React Native · TypeScript
 
 > Building responsive web applications, from appointment booking and car rentals to document review tools for Life Sciences.
 
-Frontend Engineer with **1+ year of professional experience at EPAM Systems**, working across Healthcare, Life Sciences, and web application projects. My main stack is **React, TypeScript, Redux Toolkit, and Next.js**.
+Frontend Engineer with **1+ year of professional experience at EPAM Systems**, working across Healthcare, Life Sciences, and web application projects. I work with **React, Next.js, React Native, and TypeScript**, using **Redux Toolkit** for application state management.
 
 My experience includes reusable UI components, role-based dashboards, authentication, REST API integration, asynchronous workflows, and production deployment. I also work with Generative AI tools and agentic development workflows, with foundational knowledge of AWS Lambda, serverless, and cloud-native concepts.
 
@@ -47,70 +47,43 @@ Functional, declarative, imperative, and object-oriented programming; reusable c
 ### EPAM Systems — Engineer
 **April 2026 – Present · Life Sciences Accelerator / Fact Checker**
 
-Contributing to a pharmaceutical document review solution that uses the BadgerDoc Accelerator to support the review of promotional materials and regulated workflows.
-
-- Continue development of the Fact Checker product for automated review of pharmaceutical promotional materials.
-- Work on document review workflows addressing large document volumes, slow manual review, and the risk of human error under strict regulatory requirements.
-- Collaborate with product, architecture, backend, frontend, DevOps, UX, business analysis, and QA specialists on product development and integration.
+- Contribute to Fact Checker, a pharmaceutical promotional-material review solution using the BadgerDoc Accelerator.
+- Develop automated document review workflows for regulated processes, collaborating with product, engineering, design, and QA specialists.
 
 ### EPAM Systems — Engineer
 **December 2025 – March 2026 · Diagnostic Clinic Application**
 
-Developed the frontend for a clinic platform with separate workflows for patients, receptionists, nurses, and administrators.
+- Built responsive dashboards for patients, receptionists, nurses, and administrators, with reusable UI components.
+- Implemented appointment search, booking, cancellation, and rescheduling with REST API integration and persisted application state.
+- Developed authentication and account recovery flows, GDPR consent, and CAPTCHA validation.
 
-- Built responsive role-based pages and dashboards using React and TypeScript.
-- Implemented appointment slot search, booking, cancellation, and rescheduling.
-- Integrated REST APIs with Axios and handled loading, error, and success states.
-- Managed application state with Redux Toolkit and persisted state with redux-persist.
-- Created reusable forms, modals, tables, and date/time pickers.
-- Developed registration, login, password reset, and verification code flows, alongside GDPR consent and CAPTCHA validation.
-- Applied ESLint and Prettier to maintain consistent code standards.
-
-**Stack:** React 19, TypeScript, Redux Toolkit, React Redux, redux-persist, Axios, SCSS, CSS Modules, Jest, React Testing Library, Google reCAPTCHA, OAuth 2.0, Jira, Scrum.
+**Stack:** React 19, TypeScript, Redux Toolkit, redux-persist, Axios, SCSS.
 
 ### Gyumri State Symphony Orchestra — Front-End Developer
 **December 2025 – January 2026 · Symphony Orchestra Website**
 
-Built the orchestra's digital platform for concerts, educational programs, and informational content. Solely responsible for frontend architecture, implementation, technical decisions, and production deployment; continuing to maintain and improve the website.
+- Owned frontend architecture, implementation, and production deployment of the orchestra's concert and educational-content platform; continue to maintain it.
+- Built responsive pages with Next.js App Router, SSR, and SSG, applying SEO, image optimization, lazy loading, and code splitting.
 
-- Developed a responsive React and Next.js application with reusable UI components.
-- Built dynamic event, program, and informational pages using Next.js App Router.
-- Applied SSR, SSG, and data-fetching strategies for content delivery and SEO.
-- Implemented image optimization, lazy loading, and code splitting.
-- Added semantic HTML and structured metadata, and supported mobile, tablet, desktop, and cross-browser layouts.
-- Managed application state and data flow, and deployed the application to production.
-
-**Stack:** React, Next.js, App Router, SSR, SSG, responsive design, SEO.
-
+**Stack:** React, Next.js, App Router, SSR, SSG.  
 **Website:** [gyumrisymphony.am](https://gyumrisymphony.am/)
 
 ### EPAM Systems — Front-End Developer
 **October 2025 · Car Race Simulation**
 
-Developed a single-page application for managing cars, controlling engines, running races, and tracking winners through a REST API.
+- Built a single-page racing application with car CRUD, asynchronous engine controls, and REST API integration.
+- Implemented live race animations with `requestAnimationFrame`, winners statistics, sorting, pagination, and network error handling.
 
-- Implemented car CRUD operations and asynchronous start, stop, and drive workflows.
-- Built garage management, race results, and winners views with sorting and pagination.
-- Animated car movement with `requestAnimationFrame` and updated the UI during races.
-- Managed application state, asynchronous request flows, and API/network errors.
-- Built responsive layouts using modern JavaScript, HTML, and CSS.
-
-**Stack:** JavaScript, TypeScript, HTML, CSS, Axios, Git, GitHub, GitHub Pages, ESLint, Prettier.
+**Stack:** JavaScript, TypeScript, HTML, CSS, Axios, GitHub Pages.
 
 ### Techno-Educational Academy — Front-End Developer
 **March 2025 – August 2025 · RentMyCar**
 
-Developed a peer-to-peer car rental application with vehicle listings, booking workflows, and rental management.
-
-- Built the vehicle catalog, listing details, user dashboard, and booking history.
-- Integrated REST APIs for vehicles, bookings, user profiles, and transaction-related operations.
-- Implemented asynchronous booking and availability logic with real-time UI updates.
-- Managed global state and request flows with React and Redux.
-- Added authentication, protected routes, and validated image uploads for vehicle listings.
+- Built vehicle listings, booking and availability workflows, user dashboards, and rental management with REST API integration.
+- Implemented authentication, protected routes, validated image uploads, and global state management.
 - Optimized frontend performance, reducing page load time by approximately **30%**.
-- Handled API/network errors and followed Clean Code principles for maintainability.
 
-**Stack:** React, Redux, JavaScript (ES6+), Axios, SCSS, CSS Modules, GitHub.
+**Stack:** React, Redux, JavaScript, Axios, SCSS, CSS Modules.
 
 ---
 
@@ -121,24 +94,44 @@ Bachelor's degree · Faculty of Information and Telecommunication Technologies a
 
 ## Certifications
 
-| Certification | Issuer | Year |
-| :--- | :--- | :--- |
-| Certified Partner Specialist Gemini Agent Development | Google | 2026 |
-| Certified Partner Specialist Gemini Deployment | Google | 2026 |
+| Credential | Issuer | Valid from | Valid until |
+| :--- | :--- | :--- | :--- |
+| Certified Partner Specialist Gemini Agent Development | Google | 4 Sep 2026 | 4 Mar 2027 |
+| Certified Partner Specialist Gemini Deployment | Google | 4 Sep 2026 | 4 Mar 2027 |
+| Contentstack Developer Certification | MACH | 13 Feb 2026 | Not specified |
+| AWS Knowledge: Serverless | Amazon Web Services | 16 Dec 2025 | Not specified |
 
 ## Training
 
-Additional coursework in cloud, content platforms, and AI agent development:
+### AI agents & enterprise tools
 
-- AWS Knowledge: Serverless
-- Contentstack Developer Certification
-- Deploy Gemini with Workspace Data Sources and Model Armor
-- Accelerate Development with Antigravity
-- Evaluate and Improve Agent Development Kit Agents
-- Deploy an Agent with Agent Development Kit (ADK)
-- Add Agents to Gemini
-- Find information faster with Rovo
-- Govern Agent Access with Gemini platform
+| Credential | Issuer | Valid from |
+| :--- | :--- | :--- |
+| Find information faster with Rovo | Atlassian | 29 Oct 2026 |
+| Evaluate and Improve Agent Development Kit Agents | Google | 4 Sep 2026 |
+| Deploy Gemini with Workspace Data Sources and Model Armor | Google | 4 Sep 2026 |
+| Deploy an Agent with Agent Development Kit (ADK) | Google | 3 Sep 2026 |
+| Govern Agent Access with Gemini platform | Google | 3 Sep 2026 |
+| Add Agents to Gemini | Google | 3 Sep 2026 |
+| Accelerate Development with Antigravity | Google | 30 Aug 2026 |
+
+### Frontend, APIs & cloud
+
+| Credential | Issuer | Valid from |
+| :--- | :--- | :--- |
+| Typescript For Node.Js Developers | LinkedIn Learning | 29 May 2026 |
+| Typescript Essential Training | LinkedIn | 24 May 2026 |
+| Aws: Storage And Data Management | LinkedIn Learning | 24 May 2026 |
+| Learning Rest Apis | LinkedIn | 24 May 2026 |
+| Learning Next.Js | LinkedIn | 4 Mar 2026 |
+
+### Additional learning
+
+| Credential | Issuer | Valid from |
+| :--- | :--- | :--- |
+| Tackling Climate Risk: Tools, Scenarios, and Smart Decisions | LinkedIn | 28 May 2026 |
+
+*All credentials were listed as active in the supplied records. Expiry dates were provided only for the two Google Partner Specialist certifications.*
 
 ## Languages
 
