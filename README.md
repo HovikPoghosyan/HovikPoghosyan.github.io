@@ -1,20 +1,17 @@
 <div align="center">
 
-<h1>Hovik Poghosyan</h1>
-<h3>Frontend Engineer · React · Next.js · React Native · TypeScript</h3>
+<h1>👋 Hi, I’m Hovik Poghosyan</h1>
+<h3>Software Engineering</h3>
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="52" height="52" alt="React logo" title="React" />
   &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" width="52" height="52" alt="Next.js logo" title="Next.js" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="52" height="52" alt="React Native logo" title="React Native" />
-  &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="52" height="52" alt="TypeScript logo" title="TypeScript" />
 </p>
 
 <p><strong>React &nbsp; · &nbsp; Next.js &nbsp; · &nbsp; React Native &nbsp; · &nbsp; TypeScript</strong></p>
-<p>Responsive web applications · Healthcare &amp; Life Sciences · AI-assisted development</p>
 
 </div>
 
