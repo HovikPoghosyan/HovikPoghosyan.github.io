@@ -1,24 +1,29 @@
 {
   "files": {
-    "main.css": "/static/css/main.29e5ae68.css",
-    "main.js": "/static/js/main.f5350189.js",
+    "main.css": "/static/css/main.4128fc0f.css",
+    "main.js": "/static/js/main.2c038169.js",
     "static/js/453.ad077015.chunk.js": "/static/js/453.ad077015.chunk.js",
     "static/media/hovik-portrait.png": "/static/media/hovik-portrait.4fc3d2d7b47a7cf18935.png",
     "static/media/aws.svg": "/static/media/aws.b6a223a18ab9f53bbbf741396aac2f4a.svg",
     "static/media/react.svg": "/static/media/react.4e0c97009b885bfa75c5412262a46f5f.svg",
+    "static/media/viber.svg": "/static/media/viber.857cac30a656b740c3e3319519edc56e.svg",
     "index.html": "/index.html",
+    "static/media/instagram.svg": "/static/media/instagram.4bd4a3cb2dbc5631444eee37b275b051.svg",
     "static/media/nodejs.svg": "/static/media/nodejs.3eb147b0e1b7a5455b9bf254bc5884af.svg",
     "static/media/google.svg": "/static/media/google.80f0af23341f6c7f83475b942e8f9216.svg",
+    "static/media/whatsapp.svg": "/static/media/whatsapp.681a24bac6ce67ef84bbff6285b8d751.svg",
     "static/media/typescript.svg": "/static/media/typescript.8d9549db1a0f5d73a35aa5dab48a09f9.svg",
+    "static/media/github.svg": "/static/media/github.3b21c250a99986431958daaa9246a45a.svg",
     "static/media/git.svg": "/static/media/git.c08353563539c6459b353f29d8dd7bf2.svg",
     "static/media/nextjs.svg": "/static/media/nextjs.2eee3ad3059ff52c5e34c5249e2da540.svg",
+    "static/media/telegram.svg": "/static/media/telegram.4bcc26c0602dc9b0238120d34f208343.svg",
     "static/media/linkedin.svg": "/static/media/linkedin.15f0337078f13db400acab3639711ec7.svg",
-    "main.29e5ae68.css.map": "/static/css/main.29e5ae68.css.map",
-    "main.f5350189.js.map": "/static/js/main.f5350189.js.map",
+    "main.4128fc0f.css.map": "/static/css/main.4128fc0f.css.map",
+    "main.2c038169.js.map": "/static/js/main.2c038169.js.map",
     "453.ad077015.chunk.js.map": "/static/js/453.ad077015.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.29e5ae68.css",
-    "static/js/main.f5350189.js"
+    "static/css/main.4128fc0f.css",
+    "static/js/main.2c038169.js"
   ]
 }
