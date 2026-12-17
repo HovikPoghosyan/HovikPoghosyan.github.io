@@ -1,21 +1,24 @@
 {
   "files": {
-    "main.css": "/static/css/main.88804237.css",
-    "main.js": "/static/js/main.1d04fc4e.js",
+    "main.css": "/static/css/main.390f5d88.css",
+    "main.js": "/static/js/main.a1e03d3a.js",
     "static/js/453.ad077015.chunk.js": "/static/js/453.ad077015.chunk.js",
     "static/media/hovik-portrait.png": "/static/media/hovik-portrait.4fc3d2d7b47a7cf18935.png",
+    "static/media/aws.svg": "/static/media/aws.b6a223a18ab9f53bbbf741396aac2f4a.svg",
     "static/media/react.svg": "/static/media/react.4e0c97009b885bfa75c5412262a46f5f.svg",
     "index.html": "/index.html",
     "static/media/nodejs.svg": "/static/media/nodejs.3eb147b0e1b7a5455b9bf254bc5884af.svg",
+    "static/media/google.svg": "/static/media/google.80f0af23341f6c7f83475b942e8f9216.svg",
     "static/media/typescript.svg": "/static/media/typescript.8d9549db1a0f5d73a35aa5dab48a09f9.svg",
     "static/media/git.svg": "/static/media/git.c08353563539c6459b353f29d8dd7bf2.svg",
     "static/media/nextjs.svg": "/static/media/nextjs.2eee3ad3059ff52c5e34c5249e2da540.svg",
-    "main.88804237.css.map": "/static/css/main.88804237.css.map",
-    "main.1d04fc4e.js.map": "/static/js/main.1d04fc4e.js.map",
+    "static/media/linkedin.svg": "/static/media/linkedin.15f0337078f13db400acab3639711ec7.svg",
+    "main.390f5d88.css.map": "/static/css/main.390f5d88.css.map",
+    "main.a1e03d3a.js.map": "/static/js/main.a1e03d3a.js.map",
     "453.ad077015.chunk.js.map": "/static/js/453.ad077015.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.88804237.css",
-    "static/js/main.1d04fc4e.js"
+    "static/css/main.390f5d88.css",
+    "static/js/main.a1e03d3a.js"
   ]
 }
