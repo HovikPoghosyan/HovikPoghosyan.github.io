@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.88804237.css",
-    "main.js": "/static/js/main.deb2c1ad.js",
+    "main.js": "/static/js/main.1d04fc4e.js",
     "static/js/453.ad077015.chunk.js": "/static/js/453.ad077015.chunk.js",
     "static/media/hovik-portrait.png": "/static/media/hovik-portrait.4fc3d2d7b47a7cf18935.png",
     "static/media/react.svg": "/static/media/react.4e0c97009b885bfa75c5412262a46f5f.svg",
@@ -11,11 +11,11 @@
     "static/media/git.svg": "/static/media/git.c08353563539c6459b353f29d8dd7bf2.svg",
     "static/media/nextjs.svg": "/static/media/nextjs.2eee3ad3059ff52c5e34c5249e2da540.svg",
     "main.88804237.css.map": "/static/css/main.88804237.css.map",
-    "main.deb2c1ad.js.map": "/static/js/main.deb2c1ad.js.map",
+    "main.1d04fc4e.js.map": "/static/js/main.1d04fc4e.js.map",
     "453.ad077015.chunk.js.map": "/static/js/453.ad077015.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.88804237.css",
-    "static/js/main.deb2c1ad.js"
+    "static/js/main.1d04fc4e.js"
   ]
 }
