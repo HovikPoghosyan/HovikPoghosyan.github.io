@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/static/css/main.b7b5a88c.css",
+    "main.css": "/static/css/main.4b008d33.css",
     "main.js": "/static/js/main.131c598c.js",
     "static/js/453.ad077015.chunk.js": "/static/js/453.ad077015.chunk.js",
     "static/media/hovik-portrait.png": "/static/media/hovik-portrait.4fc3d2d7b47a7cf18935.png",
@@ -16,12 +16,12 @@
     "static/media/nextjs.svg": "/static/media/nextjs.2eee3ad3059ff52c5e34c5249e2da540.svg",
     "static/media/telegram.svg": "/static/media/telegram.4bcc26c0602dc9b0238120d34f208343.svg",
     "static/media/linkedin.svg": "/static/media/linkedin.15f0337078f13db400acab3639711ec7.svg",
-    "main.b7b5a88c.css.map": "/static/css/main.b7b5a88c.css.map",
+    "main.4b008d33.css.map": "/static/css/main.4b008d33.css.map",
     "main.131c598c.js.map": "/static/js/main.131c598c.js.map",
     "453.ad077015.chunk.js.map": "/static/js/453.ad077015.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.b7b5a88c.css",
+    "static/css/main.4b008d33.css",
     "static/js/main.131c598c.js"
   ]
 }
