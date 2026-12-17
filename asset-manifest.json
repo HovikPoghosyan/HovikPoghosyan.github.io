@@ -1,13 +1,12 @@
 {
   "files": {
-    "main.css": "/static/css/main.46ded936.css",
-    "main.js": "/static/js/main.d844d9a1.js",
+    "main.css": "/static/css/main.b7b5a88c.css",
+    "main.js": "/static/js/main.131c598c.js",
     "static/js/453.ad077015.chunk.js": "/static/js/453.ad077015.chunk.js",
     "static/media/hovik-portrait.png": "/static/media/hovik-portrait.4fc3d2d7b47a7cf18935.png",
     "static/media/aws.svg": "/static/media/aws.b6a223a18ab9f53bbbf741396aac2f4a.svg",
     "static/media/react.svg": "/static/media/react.4e0c97009b885bfa75c5412262a46f5f.svg",
     "index.html": "/index.html",
-    "static/media/instagram.svg": "/static/media/instagram.4bd4a3cb2dbc5631444eee37b275b051.svg",
     "static/media/nodejs.svg": "/static/media/nodejs.3eb147b0e1b7a5455b9bf254bc5884af.svg",
     "static/media/google.svg": "/static/media/google.80f0af23341f6c7f83475b942e8f9216.svg",
     "static/media/whatsapp.svg": "/static/media/whatsapp.681a24bac6ce67ef84bbff6285b8d751.svg",
@@ -17,12 +16,12 @@
     "static/media/nextjs.svg": "/static/media/nextjs.2eee3ad3059ff52c5e34c5249e2da540.svg",
     "static/media/telegram.svg": "/static/media/telegram.4bcc26c0602dc9b0238120d34f208343.svg",
     "static/media/linkedin.svg": "/static/media/linkedin.15f0337078f13db400acab3639711ec7.svg",
-    "main.46ded936.css.map": "/static/css/main.46ded936.css.map",
-    "main.d844d9a1.js.map": "/static/js/main.d844d9a1.js.map",
+    "main.b7b5a88c.css.map": "/static/css/main.b7b5a88c.css.map",
+    "main.131c598c.js.map": "/static/js/main.131c598c.js.map",
     "453.ad077015.chunk.js.map": "/static/js/453.ad077015.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.46ded936.css",
-    "static/js/main.d844d9a1.js"
+    "static/css/main.b7b5a88c.css",
+    "static/js/main.131c598c.js"
   ]
 }
