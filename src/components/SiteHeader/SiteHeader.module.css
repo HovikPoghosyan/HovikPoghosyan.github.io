@@ -1,14 +1,159 @@
-.header { position: relative; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 1.75rem; min-height: 88px; border-bottom: 1px solid #171b32; }
-.brand { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; flex-shrink: 0; }
-.monogram { font-weight: 900; font-style: italic; font-size: 2.6rem; line-height: 1; letter-spacing: -0.08em; background: linear-gradient(120deg, var(--color-purple) 30%, var(--color-blue), var(--color-cyan)); background-clip: text; -webkit-background-clip: text; color: transparent; }
-.brandName { text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.95rem; font-weight: 750; }
-.navigation { display: flex; gap: clamp(1rem, 2.2vw, 2rem); align-self: stretch; align-items: center; }
-.navigation a { position: relative; text-decoration: none; padding: 1.8rem 0; font-size: 0.8rem; color: var(--color-muted); transition: color var(--motion-duration); }
-.navigation a:hover, .navigation a[aria-current] { color: var(--color-text); }
-.navigation a[aria-current]::after { content: ''; position: absolute; bottom: 8px; left: -8px; right: -8px; height: 2px; background: linear-gradient(90deg, transparent, var(--color-blue), var(--color-purple), transparent); box-shadow: 0 0 14px var(--color-blue), 0 3px 14px var(--color-purple); }
-.download { display: inline-flex; justify-content: center; align-items: center; gap: 0.65rem; flex-shrink: 0; padding: 0.55rem 1.1rem; border: 1px solid transparent; border-radius: var(--radius-pill); background: linear-gradient(var(--color-background), var(--color-background)) padding-box, linear-gradient(110deg, var(--color-cyan), var(--color-purple)) border-box; color: var(--color-text); font-size: 0.75rem; text-decoration: none; }
-.download > span { font-size: 1.2rem; color: var(--color-purple); }
-.download:disabled { cursor: not-allowed; color: var(--color-muted); }
-@media (max-width: 1000px) { .header { flex-wrap: wrap; gap: 0.5rem 1rem; padding: 1rem 0 0; } .navigation { order: 3; width: 100%; justify-content: space-between; gap: 0.6rem; } .navigation a { padding: 1rem 0; } .navigation a[aria-current]::after { bottom: 0; left: 0; right: 0; } }
-@media (max-width: 420px) { .brandName { font-size: 0.8rem; } .navigation a { font-size: 0.65rem; } .download { padding: 0.45rem 0.8rem; } }
-@media (forced-colors: active) { .monogram { background: none; color: CanvasText; } }
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--color-background);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.75rem;
+  border-bottom: 1px solid #171b32;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.monogram {
+  font-weight: 900;
+  font-style: italic;
+  font-size: 2.6rem;
+  line-height: 1;
+  letter-spacing: -0.08em;
+  background: linear-gradient(
+    120deg,
+    var(--color-purple) 30%,
+    var(--color-blue),
+    var(--color-cyan)
+  );
+  background-clip: text;
+  width: 60px;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.brandName {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.95rem;
+  font-weight: 750;
+}
+.navigation {
+  display: flex;
+  gap: clamp(1rem, 2.2vw, 2rem);
+  align-self: stretch;
+  align-items: center;
+}
+.navigation a {
+  position: relative;
+  text-decoration: none;
+  padding: 1.8rem 0;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  transition: color var(--motion-duration);
+}
+.navigation a:hover,
+.navigation a[aria-current] {
+  color: var(--color-text);
+}
+.navigation a[aria-current]::after {
+  content: "";
+  position: absolute;
+  bottom: 8px;
+  left: -8px;
+  right: -8px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-blue),
+    var(--color-purple),
+    transparent
+  );
+  box-shadow:
+    0 0 14px var(--color-blue),
+    0 3px 14px var(--color-purple);
+}
+.download {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+  padding: 0.55rem 1.1rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  background:
+    linear-gradient(var(--color-background), var(--color-background))
+      padding-box,
+    linear-gradient(110deg, var(--color-cyan), var(--color-purple)) border-box;
+  color: var(--color-text);
+  font-size: 0.75rem;
+  text-decoration: none;
+}
+.download > span {
+  color: var(--color-purple);
+}
+.download:disabled {
+  cursor: not-allowed;
+  color: var(--color-muted);
+}
+@media (max-width: 1000px) {
+  .header {
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    padding: 1rem 0 0;
+  }
+  .navigation {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.6rem;
+  }
+  .navigation a {
+    padding: 1rem 0;
+  }
+  .navigation a[aria-current]::after {
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+}
+@media (max-width: 600px) {
+  .navigation {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-basis: 100%;
+    min-width: 0;
+    max-width: 100%;
+    justify-content: flex-start;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: 0.5rem;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-muted) var(--color-background);
+  }
+  .navigation a {
+    flex-shrink: 0;
+    white-space: nowrap;
+    padding: 0.65rem 0.25rem;
+  }
+}
+@media (max-width: 420px) {
+  .brandName {
+    font-size: 0.8rem;
+  }
+  .navigation a {
+    font-size: 0.8rem;
+  }
+  .download {
+    padding: 0.45rem 0.8rem;
+  }
+}
+@media (forced-colors: active) {
+  .monogram {
+    background: none;
+    color: CanvasText;
+  }
+}

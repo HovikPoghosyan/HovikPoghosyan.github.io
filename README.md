@@ -19,7 +19,10 @@
 
 ## About me
 
-Frontend Engineer with **1+ year of professional experience at EPAM Systems**, working across Healthcare, Life Sciences, and web application projects. I work with **React, Next.js, React Native, and TypeScript**, using **Redux Toolkit** for application state management.
+I am a Frontend Engineer from **Gyumri, Armenia**, with **1+ year of professional experience at EPAM Systems** across healthcare, life sciences, and web application projects. I develop web and mobile interfaces with **React, Next.js, React Native, and TypeScript**, using **Redux Toolkit** for application state management.
+
+**Date of birth:** 8 March 2005.  
+**Driving licence:** Categories B, C and D.
 
 My experience includes reusable UI components, role-based dashboards, authentication, REST API integration, asynchronous workflows, and production deployment. I also work with Generative AI tools and agentic development workflows, with foundational knowledge of AWS Lambda, serverless, and cloud-native concepts.
 
@@ -27,7 +30,7 @@ My experience includes reusable UI components, role-based dashboards, authentica
 
 <div align="center">
 
-[Technical skills](#technical-skills) &nbsp; · &nbsp; [Experience](#experience) &nbsp; · &nbsp; [Education](#education) &nbsp; · &nbsp; [Certifications](#certifications) &nbsp; · &nbsp; [Training](#training) &nbsp; · &nbsp; [Languages](#languages)
+[Technical skills](#technical-skills) &nbsp; · &nbsp; [Experience](#experience) &nbsp; · &nbsp; [Education](#education) &nbsp; · &nbsp; [Certifications](#certifications) &nbsp; · &nbsp; [Languages](#languages) &nbsp; · &nbsp; [Contact](#contact)
 
 </div>
 
@@ -109,64 +112,74 @@ Functional, declarative, imperative, and object-oriented programming; reusable c
 
 ## Education
 
-**National Polytechnic University of Armenia**  
-Bachelor's degree · Faculty of Information and Telecommunication Technologies and Electronics
+1. **National Polytechnic University of Armenia**
+
+   2023 — 2027 (Expected)
+
+   Bachelor's Degree in Computer Science  
+   Currently studying
+
+2. **Foton School**
+
+   2015 — 2023 · Gyumri, Armenia
+
+   Secondary Education
+
+3. **School No. 20**
+
+   2011 — 2015
+
+   Primary Education
 
 ## Certifications
 
+15 professional certifications and course credentials, with certificate links. Building Scalable Microservices with TypeScript and Node.js was added from the supplied certificate link; its dates were not provided. Expiry dates were provided only for the two Google Partner Specialist certifications; “Not specified” does not mean a credential never expires.
+
+### Professional certifications
+
 | Credential | Issuer | Valid from | Valid until |
 | :--- | :--- | :--- | :--- |
-| Certified Partner Specialist Gemini Agent Development | Google | 4 Sep 2026 | 4 Mar 2027 |
-| Certified Partner Specialist Gemini Deployment | Google | 4 Sep 2026 | 4 Mar 2027 |
-| Contentstack Developer Certification | MACH | 13 Feb 2026 | Not specified |
-| AWS Knowledge: Serverless | Amazon Web Services | 16 Dec 2025 | Not specified |
+| [Certified Partner Specialist Gemini Deployment](https://www.credly.com/badges/ed15e0ca-b6ea-4a12-af10-6d1d9b881897) | Google | 4 Sep 2026 | 4 Mar 2027 |
+| [Certified Partner Specialist Gemini Agent Development](https://www.credly.com/badges/477bf3d7-4dc2-401d-aeb2-6ca118fb2b8f) | Google | 4 Sep 2026 | 4 Mar 2027 |
+| [AWS Knowledge: Serverless](https://www.credly.com/badges/7ca40b39-28a2-4cd7-b9e1-5020e39aabf4) | Amazon Web Services | 16 Dec 2025 | Not specified |
 
-## Training
+### AI agents & enterprise tools
 
-<details>
-<summary><strong>AI agents & enterprise tools</strong> · 7 credentials</summary>
+| Credential | Issuer | Valid from | Valid until |
+| :--- | :--- | :--- | :--- |
+| [Deploy Gemini with Workspace Data Sources and Model Armor](https://www.credly.com/badges/7b8293e6-4872-4ada-b81a-ed4837199458) | Google | 4 Sep 2026 | Not specified |
+| [Evaluate and Improve Agent Development Kit Agents](https://www.credly.com/badges/c834e851-ad22-4c17-9910-3ea99fba208f) | Google | 4 Sep 2026 | Not specified |
+| [Deploy an Agent with Agent Development Kit (ADK)](https://www.credly.com/badges/ebeddd3e-2e69-4a28-9c09-9e85abb59293) | Google | 3 Sep 2026 | Not specified |
+| [Add Agents to Gemini](https://www.credly.com/badges/94a4afb1-6b2e-45e6-a795-3a6b87890f03) | Google | 3 Sep 2026 | Not specified |
+| [Govern Agent Access with Gemini platform](https://www.credly.com/badges/5486831b-dadc-4da0-af49-36cd55ca91ac) | Google | 3 Sep 2026 | Not specified |
+| [Accelerate Development with Antigravity](https://www.credly.com/badges/b2b86f4a-1df0-4ac1-a72f-541593a4f047) | Google | 30 Aug 2026 | Not specified |
 
+### Frontend, APIs & cloud
 
-| Credential | Issuer | Valid from |
-| :--- | :--- | :--- |
-| Find information faster with Rovo | Atlassian | 29 Oct 2026 |
-| Evaluate and Improve Agent Development Kit Agents | Google | 4 Sep 2026 |
-| Deploy Gemini with Workspace Data Sources and Model Armor | Google | 4 Sep 2026 |
-| Deploy an Agent with Agent Development Kit (ADK) | Google | 3 Sep 2026 |
-| Govern Agent Access with Gemini platform | Google | 3 Sep 2026 |
-| Add Agents to Gemini | Google | 3 Sep 2026 |
-| Accelerate Development with Antigravity | Google | 30 Aug 2026 |
-
-</details>
-
-<details>
-<summary><strong>Frontend, APIs & cloud</strong> · 5 credentials</summary>
-
-
-| Credential | Issuer | Valid from |
-| :--- | :--- | :--- |
-| Typescript For Node.Js Developers | LinkedIn Learning | 29 May 2026 |
-| Typescript Essential Training | LinkedIn | 24 May 2026 |
-| Aws: Storage And Data Management | LinkedIn Learning | 24 May 2026 |
-| Learning Rest Apis | LinkedIn | 24 May 2026 |
-| Learning Next.Js | LinkedIn | 4 Mar 2026 |
-
-</details>
-
-<details>
-<summary><strong>Additional learning</strong> · 1 credential</summary>
-
-
-| Credential | Issuer | Valid from |
-| :--- | :--- | :--- |
-| Tackling Climate Risk: Tools, Scenarios, and Smart Decisions | LinkedIn | 28 May 2026 |
-
-</details>
-
-*All credentials were listed as active in the supplied records. Expiry dates were provided only for the two Google Partner Specialist certifications.*
+| Credential | Issuer | Valid from | Valid until |
+| :--- | :--- | :--- | :--- |
+| [Typescript For Node.Js Developers](https://www.linkedin.com/learning/certificates/386e3a1a509ccc5e8c5379800c86be3d57bb1404977fb201a0d0647ecc3401b5?u=2113185) | LinkedIn Learning | 29 May 2026 | Not specified |
+| [Typescript Essential Training](https://www.linkedin.com/learning/certificates/09ccc21fbf286ca6fdf421b34e9717f3f6d2e74585dd69236bc2367d57d4954c?u=2113185) | LinkedIn | 24 May 2026 | Not specified |
+| [Aws: Storage And Data Management](https://www.linkedin.com/learning/certificates/f128b9e4e657d4dd3a0cf0a558c8bd5ce61954c9f9b6328041758d0c7afb2f90?u=2113185) | LinkedIn Learning | 24 May 2026 | Not specified |
+| [Learning Rest Apis](https://www.linkedin.com/learning/certificates/02a9df3132a39d338fadf99b45f10d85fc8e96d38112acc896009867496923aa?u=2113185) | LinkedIn | 24 May 2026 | Not specified |
+| [Learning Next.Js](https://www.linkedin.com/learning/certificates/2a8e62ce433e265d34c9d10fe67999e16dc9a6b1780f4f894729b9c39b01dcc4?u=2113185) | LinkedIn | 4 Mar 2026 | Not specified |
+| [Building Scalable Microservices with TypeScript and Node.js](https://www.linkedin.com/learning/certificates/4b982b1dcb2de20f773d09fac737ef2a1b03976f67b22c57ab585375248488c3?u=2113185) | LinkedIn Learning | Not specified | Not specified |
 
 ---
 
 ## Languages
 
-Armenian · English · Russian
+Armenian — Native · English — B2 · Russian — C1
+
+---
+
+## Contact
+
+- **Email:** [hovik.poghosyan2005@gmail.com](mailto:hovik.poghosyan2005@gmail.com)
+- **Phone:** [+37498080305](tel:+37498080305)
+- **Instagram:** [poghosyan_hovik](https://www.instagram.com/poghosyan_hovik?hvrq=MWRpemFhcWVpZmR4NA%3D%3D&utm_source=qr)
+- **Telegram:** [PoghosyanHovik](https://t.me/PoghosyanHovik)
+- **LinkedIn:** [Hovik Poghosyan](https://www.linkedin.com/in/hovik-poghosyan-89bb5a352)
+- **WhatsApp:** [Open chat](https://wa.me/37498080305)
+- **Viber:** [Open chat in Viber](viber://chat?number=%2B37498080305) — requires the Viber app; if the link is unavailable in your Markdown viewer, use +37498080305.
+- **GitHub:** [HovikPoghosyan](https://github.com/HovikPoghosyan/)

@@ -18,6 +18,8 @@ const logos = {
 
 const ORBIT_DURATION_SECONDS = 24;
 const SPIN_DURATION_SECONDS = 16;
+// Rounded cross-sections fill the corners between the front and back faces.
+const BODY_LAYERS = Array.from({ length: 11 }, (_, index) => index - 5);
 
 function getOrbitStyles(index, count) {
   // Equal path-length fractions and one shared duration preserve spacing
@@ -43,6 +45,13 @@ export default function TechnologyOrbit({ technologies }) {
         {technologies.map((technology, index) => (
           <li key={technology} className={styles.badge} style={getOrbitStyles(index, technologies.length)}>
             <div className={styles.tile}>
+              {BODY_LAYERS.map(depth => (
+                <div key={depth} className={styles.bodyLayer} style={{ '--layer-depth': `${depth}px` }} aria-hidden="true" />
+              ))}
+              <div className={`${styles.edge} ${styles.edgeLeft}`} aria-hidden="true" />
+              <div className={`${styles.edge} ${styles.edgeRight}`} aria-hidden="true" />
+              <div className={`${styles.edge} ${styles.edgeTop}`} aria-hidden="true" />
+              <div className={`${styles.edge} ${styles.edgeBottom}`} aria-hidden="true" />
               <div className={`${styles.face} ${styles.front}`}>
                 {logos[technology] && <img src={logos[technology]} alt="" width="40" height="40" draggable="false" />}
                 <span>{technology}</span>
@@ -54,9 +63,9 @@ export default function TechnologyOrbit({ technologies }) {
           </li>
         ))}
       </ul>
-      <button className={styles.pauseButton} type="button" onClick={() => setPaused(value => !value)} aria-label="Pause technology orbit" aria-pressed={paused}>
+      {/* <button className={styles.pauseButton} type="button" onClick={() => setPaused(value => !value)} aria-label="Pause technology orbit" aria-pressed={paused}>
         {paused ? 'Resume orbit' : 'Pause orbit'}
-      </button>
+      </button> */}
     </>
   );
 }

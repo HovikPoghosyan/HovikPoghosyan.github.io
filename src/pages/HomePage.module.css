@@ -1,17 +1,92 @@
-.page { max-width: var(--content-width); margin-inline: auto; padding: 0 2rem; }
-.skipLink { position: fixed; z-index: 10; top: 1rem; left: 1rem; padding: 0.75rem 1rem; background: var(--color-surface); border-radius: var(--radius-small); transform: translateY(-200%); }
-.skipLink:focus { transform: translateY(0); }
-.about { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; padding: 3rem 0; border-top: 1px solid var(--color-border); }
-.about h2, .contact h2 { font-size: 2rem; letter-spacing: -0.025em; }
-.about p { color: var(--color-muted); }
-.currentWork { margin-top: 1rem; }
-.details { margin: 1.5rem 0 0; }
-.details > div + div { margin-top: 1rem; }
-.details dt { font-size: 0.85rem; color: var(--color-purple); }
-.details dd { margin: 0.25rem 0 0; color: var(--color-muted); }
-.contact { padding: 3rem 0 4rem; text-align: center; border-top: 1px solid var(--color-border); }
-.contact p, .contact > a { display: inline-block; margin-top: 0.75rem; color: var(--color-muted); }
+.page {
+  max-width: var(--content-width);
+  margin-inline: auto;
+  padding: 0 2rem;
+}
+.skipLink {
+  position: fixed;
+  z-index: 10;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--color-surface);
+  border-radius: var(--radius-small);
+  transform: translateY(-200%);
+}
+.skipLink:focus {
+  transform: translateY(0);
+}
+.about {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+  padding: 3rem 0;
+  border-top: 1px solid var(--color-border);
+}
+.about h2,
+.contact h2 {
+  font-size: 2rem;
+  letter-spacing: -0.025em;
+}
+.about p {
+  color: var(--color-muted);
+}
+.currentWork {
+  margin-top: 1rem;
+}
+.details {
+  margin: 1.5rem 0 0;
+}
+.details > div + div {
+  margin-top: 1rem;
+}
+.details dt {
+  font-size: 0.85rem;
+  color: var(--color-purple);
+}
+.details dd {
+  margin: 0.25rem 0 0;
+  color: var(--color-muted);
+}
+.education {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+.education li {
+  padding-left: 0.25rem;
+}
+.education li + li {
+  margin-top: 1.5rem;
+}
+.education .institution {
+  font-weight: 650;
+}
+.educationPeriod {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}
+.education .studyStatus {
+  margin-top: 0.25rem;
+  color: var(--color-purple);
+  font-size: 0.85rem;
+}
+.contact {
+  padding: 3rem 0 4rem;
+  text-align: center;
+  border-top: 1px solid var(--color-border);
+}
+.contact p,
+.contact > a {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: var(--color-muted);
+}
 @media (max-width: 600px) {
-  .page { padding: 1rem 1rem 0; }
-  .about { grid-template-columns: 1fr; gap: 1rem; }
+  .page {
+    padding: 1rem 1rem 0;
+  }
+  .about {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
 }

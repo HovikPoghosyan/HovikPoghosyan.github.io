@@ -20,7 +20,10 @@ a:focus-visible, button:focus-visible {
   outline: 3px solid var(--color-focus);
   outline-offset: 5px;
 }
-section[id], main[id] { scroll-margin-top: 2rem; }
+section[id], main[id] { scroll-margin-top: 7rem; }
+@media (max-width: 1000px) {
+  section[id], main[id] { scroll-margin-top: 10rem; }
+}
 ::selection { background: var(--color-blue); color: var(--color-text); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
