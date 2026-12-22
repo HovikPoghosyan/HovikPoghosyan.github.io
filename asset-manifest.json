@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.c734427d.css",
-    "main.js": "/static/js/main.28be8ff1.js",
+    "main.css": "/static/css/main.e0d678e8.css",
+    "main.js": "/static/js/main.d25e6fc3.js",
     "static/js/453.ad077015.chunk.js": "/static/js/453.ad077015.chunk.js",
     "static/media/hovik-portrait.png": "/static/media/hovik-portrait.4fc3d2d7b47a7cf18935.png",
     "static/media/aws.svg": "/static/media/aws.b6a223a18ab9f53bbbf741396aac2f4a.svg",
@@ -16,12 +16,12 @@
     "static/media/nextjs.svg": "/static/media/nextjs.2eee3ad3059ff52c5e34c5249e2da540.svg",
     "static/media/telegram.svg": "/static/media/telegram.4bcc26c0602dc9b0238120d34f208343.svg",
     "static/media/linkedin.svg": "/static/media/linkedin.15f0337078f13db400acab3639711ec7.svg",
-    "main.c734427d.css.map": "/static/css/main.c734427d.css.map",
-    "main.28be8ff1.js.map": "/static/js/main.28be8ff1.js.map",
+    "main.e0d678e8.css.map": "/static/css/main.e0d678e8.css.map",
+    "main.d25e6fc3.js.map": "/static/js/main.d25e6fc3.js.map",
     "453.ad077015.chunk.js.map": "/static/js/453.ad077015.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.c734427d.css",
-    "static/js/main.28be8ff1.js"
+    "static/css/main.e0d678e8.css",
+    "static/js/main.d25e6fc3.js"
   ]
 }
