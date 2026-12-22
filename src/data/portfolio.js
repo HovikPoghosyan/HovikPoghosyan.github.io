@@ -7,18 +7,20 @@ export const portfolio = {
   firstName: 'Hovik',
   initials: 'HP',
   role: 'Front-end Engineer',
+  experienceYears: '2+',
+  primaryTechnologies: ['React', 'Next.js', 'TypeScript', 'React Native'],
   summary: 'Building modern web and mobile experiences with React, Next.js, TypeScript, and React Native.',
   currentWork: 'Currently contributing at EPAM Systems.',
   portrait: { src: portrait, alt: 'Hovik Poghosyan' },
   cvUrl: `${process.env.PUBLIC_URL}/Hovik_Poghosyan_CV.docx`,
   technologies: ['React', 'TypeScript', 'Node.js', 'Git', 'Next.js'],
-  about: 'I am a Frontend Engineer from Gyumri, Armenia, with professional experience at EPAM Systems across healthcare, life sciences, and web application projects. I develop web and mobile interfaces with React, Next.js, React Native, and TypeScript. My work includes reusable component architecture, role-based dashboards, authentication, state management, REST API integration, and production deployment.',
+  about: 'I am a Frontend Engineer from Gyumri, Armenia, with 2+ years of experience building web and mobile applications. My professional experience at EPAM Systems spans healthcare, life sciences, and web application projects. I develop web and mobile interfaces with React, Next.js, React Native, and TypeScript. My work includes reusable component architecture, role-based dashboards, authentication, state management, REST API integration, and production deployment.',
   location: 'Gyumri, Armenia',
   dateOfBirth: '2005-03-08',
   drivingLicence: 'Categories B, C and D',
   education: [
     { institution: 'National Polytechnic University of Armenia', period: '2023 — 2027 (Expected)', qualification: "Bachelor's Degree in Computer Science", status: 'Currently studying' },
-    { institution: 'Foton School', period: '2015 — 2023', location: 'Gyumri, Armenia', qualification: 'Secondary Education' },
+    { institution: 'Photon School', period: '2015 — 2023', location: 'Gyumri, Armenia', qualification: 'Secondary Education' },
     { institution: 'School No. 20', period: '2011 — 2015', qualification: 'Primary Education' },
   ],
   languages: ['Armenian — Native', 'English — B2', 'Russian — C1'],
@@ -26,11 +28,9 @@ export const portfolio = {
     email: 'hovik.poghosyan2005@gmail.com',
     phone: '+37498080305',
     github: 'https://github.com/HovikPoghosyan/',
-    instagram: 'https://www.instagram.com/poghosyan_hovik?hvrq=MWRpemFhcWVpZmR4NA%3D%3D&utm_source=qr',
     telegram: 'https://t.me/PoghosyanHovik',
     linkedin: 'https://www.linkedin.com/in/hovik-poghosyan-89bb5a352',
     whatsapp: 'https://wa.me/37498080305',
-    viber: 'viber://chat?number=%2B37498080305',
   },
 };
 
@@ -97,7 +97,6 @@ export const certificationGroups = [
 export const experience = [
   { id: 'epam-life-sciences', company: 'EPAM Systems', role: 'Engineer', period: 'April 2026 — Present', project: 'Life Sciences Accelerator / Fact Checker', description: 'Contributing to pharmaceutical promotional-material review and automated document review workflows for regulated processes.' },
   { id: 'epam-clinic', company: 'EPAM Systems', role: 'Engineer', period: 'December 2025 — March 2026', project: 'Diagnostic Clinic Application', description: 'Built role-based dashboards, appointment workflows, authentication and account recovery flows.' },
-  { id: 'orchestra', company: 'Gyumri State Symphony Orchestra', role: 'Front-End Developer', period: 'December 2025 — January 2026', project: 'Symphony Orchestra Website', description: 'Owned frontend architecture, implementation, and production deployment; continue to maintain the platform.' },
   { id: 'epam-race', company: 'EPAM Systems', role: 'Front-End Developer', period: 'October 2025', project: 'Car Race Simulation', description: 'Built asynchronous engine controls, race animations, and winners statistics with REST API integration.' },
   { id: 'academy', company: 'Techno-Educational Academy', role: 'Front-End Developer', period: 'March 2025 — August 2025', project: 'RentMyCar', description: 'Built vehicle listings, booking workflows, authentication, and rental management.' },
 ];

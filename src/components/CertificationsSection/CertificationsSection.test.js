@@ -13,24 +13,29 @@ test('renders all 15 supplied credentials with their issuers and known dates', (
   credentials.forEach(credential => {
     const heading = section.getByRole('heading', { level: 4, name: credential.title });
     const element = heading.closest('li');
+    expect(element).toHaveAttribute('data-aos', 'fade-up');
     const entry = within(element);
     expect(entry.getByText(credential.issuer)).toBeInTheDocument();
     const dates = element.querySelectorAll('dd');
-    [credential.validFrom, credential.validUntil].forEach((date, index) => {
-      if (date) {
-        expect(dates[index].querySelector('time')).toHaveAttribute('datetime', date);
-      } else {
-        expect(dates[index]).toHaveTextContent('Not specified');
-        expect(dates[index].querySelector('time')).toBeNull();
-      }
-    });
+    expect(dates).toHaveLength(1);
+    expect(entry.getByText('Valid from')).toBeInTheDocument();
+    if (credential.validFrom) {
+      expect(dates[0].querySelector('time')).toHaveAttribute('datetime', credential.validFrom);
+    } else {
+      expect(dates[0]).toHaveTextContent('Not specified');
+      expect(dates[0].querySelector('time')).toBeNull();
+    }
   });
 });
 
-test('only the two Google Partner Specialist credentials have specified expiry dates', () => {
+test('cards show start dates and a blue shield verification badge', () => {
   render(<CertificationsSection groups={certificationGroups} />);
-  expect(screen.getAllByText('4 Mar 2027')).toHaveLength(2);
-  expect(screen.getAllByText('Not specified')).toHaveLength(14);
+  expect(screen.queryByText('Valid until')).not.toBeInTheDocument();
+  const badges = screen.getAllByText('Verified');
+  expect(badges).toHaveLength(credentials.length);
+  badges.forEach(badge => {
+    expect(badge.querySelector('svg')).toHaveAttribute('aria-hidden', 'true');
+  });
   expect(new Set(credentials.map(credential => credential.title)).size).toBe(15);
 });
 

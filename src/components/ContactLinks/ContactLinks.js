@@ -1,17 +1,13 @@
-import instagramLogo from '../../assets/brands/instagram/instagram.svg';
 import telegramLogo from '../../assets/brands/telegram/telegram.svg';
 import linkedinLogo from '../../assets/brands/linkedin.svg';
 import whatsappLogo from '../../assets/brands/whatsapp/whatsapp.svg';
-import viberLogo from '../../assets/brands/viber/viber.svg';
 import githubLogo from '../../assets/brands/github/github.svg';
 import styles from './ContactLinks.module.css';
 
 const platforms = [
-  { key: 'instagram', label: 'Instagram', logo: instagramLogo, color: 'linear-gradient(45deg, #FEDA75, #FA7E1E, #D62976, #962FBF, #4F5BD5)' },
   { key: 'telegram', label: 'Telegram', logo: telegramLogo, color: '#26A5E4' },
   { key: 'linkedin', label: 'LinkedIn', logo: linkedinLogo },
   { key: 'whatsapp', label: 'WhatsApp', logo: whatsappLogo, color: '#25D366' },
-  { key: 'viber', label: 'Viber', logo: viberLogo, color: '#7360F2' },
   { key: 'github', label: 'GitHub', logo: githubLogo, color: '#4ADE80' },
 ];
 
@@ -36,7 +32,7 @@ export default function ContactLinks({ contact, compact = false }) {
       {links.map(link => {
         const external = link.url.startsWith('https://');
         return (
-          <a key={link.key} href={link.url} target={external ? '_blank' : undefined} rel={external ? 'noopener noreferrer' : undefined} title={link.key === 'viber' ? 'Open chat in the Viber app' : undefined}>
+          <a key={link.key} href={link.url} target={external ? '_blank' : undefined} rel={external ? 'noopener noreferrer' : undefined}>
             <span className={styles.logo}>
               {link.color ? <span className={styles.coloredLogo} data-brand-logo={link.key} aria-hidden="true" style={{ '--brand-fill': link.color, '--brand-mask': `url("${link.logo}")` }} /> : link.logo ? <img src={link.logo} alt="" width="24" height="24" /> : <ContactIcon type={link.key} />}
             </span>

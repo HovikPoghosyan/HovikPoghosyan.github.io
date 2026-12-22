@@ -82,15 +82,6 @@ Functional, declarative, imperative, and object-oriented programming; reusable c
 
 **Stack:** React 19, TypeScript, Redux Toolkit, redux-persist, Axios, SCSS.
 
-### Gyumri State Symphony Orchestra — Front-End Developer
-**December 2025 – January 2026 · Symphony Orchestra Website**
-
-- Owned frontend architecture, implementation, and production deployment of the orchestra's concert and educational-content platform; continue to maintain it.
-- Built responsive pages with Next.js App Router, SSR, and SSG, applying SEO, image optimization, lazy loading, and code splitting.
-
-**Stack:** React, Next.js, App Router, SSR, SSG.  
-**Website:** [gyumrisymphony.am](https://gyumrisymphony.am/)
-
 ### EPAM Systems — Front-End Developer
 **October 2025 · Car Race Simulation**
 
@@ -177,9 +168,7 @@ Armenian — Native · English — B2 · Russian — C1
 
 - **Email:** [hovik.poghosyan2005@gmail.com](mailto:hovik.poghosyan2005@gmail.com)
 - **Phone:** [+37498080305](tel:+37498080305)
-- **Instagram:** [poghosyan_hovik](https://www.instagram.com/poghosyan_hovik?hvrq=MWRpemFhcWVpZmR4NA%3D%3D&utm_source=qr)
 - **Telegram:** [PoghosyanHovik](https://t.me/PoghosyanHovik)
 - **LinkedIn:** [Hovik Poghosyan](https://www.linkedin.com/in/hovik-poghosyan-89bb5a352)
 - **WhatsApp:** [Open chat](https://wa.me/37498080305)
-- **Viber:** [Open chat in Viber](viber://chat?number=%2B37498080305) — requires the Viber app; if the link is unavailable in your Markdown viewer, use +37498080305.
 - **GitHub:** [HovikPoghosyan](https://github.com/HovikPoghosyan/)

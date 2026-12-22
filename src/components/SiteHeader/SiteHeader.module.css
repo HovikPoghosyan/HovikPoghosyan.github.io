@@ -2,12 +2,25 @@
   position: sticky;
   top: 0;
   z-index: 5;
+  isolation: isolate;
+  width: 100%;
   background: var(--color-background);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1.75rem;
   border-bottom: 1px solid #171b32;
+}
+/* Paint across the viewport without widening the content or adding overflow. */
+.header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--color-background);
+  box-shadow: 0 0 0 100vmax var(--color-background);
+  clip-path: inset(0 -100vmax);
+  pointer-events: none;
 }
 .brand {
   display: flex;
@@ -121,18 +134,64 @@
   }
 }
 @media (max-width: 600px) {
+  .header {
+    column-gap: 0.5rem;
+    padding-bottom: 0.5rem;
+    /* Reserve the menu's space without changing layout when it animates. */
+    margin-bottom: var(--mobile-nav-height, 64px);
+  }
+  .header::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: var(--mobile-nav-height, 64px);
+    z-index: -1;
+    background: var(--color-background);
+    box-shadow: 0 0 0 100vmax var(--color-background);
+    clip-path: inset(0 -100vmax);
+    pointer-events: none;
+    opacity: 1;
+    transition: opacity 180ms ease;
+  }
+  .header[data-menu-collapsed='true']::after { opacity: 0; }
   .navigation {
+    position: absolute;
+    isolation: isolate;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--color-background);
+    border-bottom: 1px solid var(--color-border);
     display: flex;
     flex-wrap: nowrap;
-    flex-basis: 100%;
     min-width: 0;
     max-width: 100%;
     justify-content: flex-start;
     gap: 1rem;
     overflow-x: auto;
     padding: 0.5rem;
-    scrollbar-width: thin;
-    scrollbar-color: var(--color-muted) var(--color-background);
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    transition:
+      opacity 180ms ease,
+      transform 200ms ease,
+      visibility 0s;
+  }
+  .navigation::-webkit-scrollbar { display: none; }
+  .header[data-menu-collapsed="true"] .navigation {
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition:
+      opacity 180ms ease,
+      transform 200ms ease,
+      visibility 0s 200ms;
   }
   .navigation a {
     flex-shrink: 0;

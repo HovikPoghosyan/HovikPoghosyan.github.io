@@ -22,74 +22,291 @@
 .credentials {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem 2rem;
+  gap: 1.5rem;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 .credentials li {
-  padding-bottom: 1.25rem;
-  border-bottom: 1px solid var(--color-border);
-  overflow-wrap: anywhere;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  overflow: hidden;
+  border: 1px solid transparent;
+  border-radius: 24px;
+  background:
+    linear-gradient(120deg, #08152d, #060817 48%, #110b28) padding-box,
+    linear-gradient(115deg, #64ceff, #303c70 42%, #a63bfa) border-box;
+  box-shadow:
+    -8px 0 28px -20px #2799ff,
+    8px 0 28px -20px #a63bfa;
 }
-.credentials h4 {
-  margin: 0;
-  font-size: 1rem;
-  font-weight: 650;
+.credentials li::before,
+.credentials li::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
 }
-.issuer {
+.credentials li::before {
+  width: 210px;
+  height: 210px;
+  top: -155px;
+  left: -65px;
+  transform: rotate(-35deg);
+  background: linear-gradient(135deg, #247de866, #247de808);
+  border: 1px solid #5dafff33;
+}
+.credentials li::after {
+  width: 290px;
+  height: 290px;
+  right: -205px;
+  bottom: -215px;
+  border: 28px solid #8a35ec38;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 1px #a852ff44,
+    inset 0 0 28px #7a29ce44;
+}
+.emblem {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 0.75rem;
-  color: var(--color-muted);
-  font-size: 0.9rem;
+  justify-content: center;
+  filter: drop-shadow(-3px 0 8px #36b9ff55) drop-shadow(3px 0 8px #943cff55);
 }
 .logo {
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 104px;
+  height: 118px;
   flex-shrink: 0;
-  width: 44px;
-  height: 44px;
-  border-radius: 44px;
-  background: #fff;
+  position: relative;
+  isolation: isolate;
+  clip-path: polygon(50% 0, 96% 25%, 96% 75%, 50% 100%, 4% 75%, 4% 25%);
+  background: linear-gradient(120deg, #62d7ff, #aac8ff 42%, #a537fa);
+}
+.logo::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  z-index: -1;
+  clip-path: inherit;
+  background: linear-gradient(135deg, #fff, #e9e9ff);
 }
 .logo img {
-  width: 32px;
-  height: 32px;
+  width: 64px;
+  height: 64px;
   object-fit: contain;
 }
-.openButton {
+.initial {
+  color: #336fe8;
+  font-size: 3rem;
+  font-weight: 700;
+}
+.cardContent {
+  min-width: 0;
+  padding-left: 1rem;
+  border-left: 1px solid #73729b40;
+}
+.issuerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.issuer {
+  margin: 0;
+  min-width: 0;
+  color: var(--color-muted);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+.credentials h4 {
+  margin: 0;
+  font-size: clamp(1rem, 1.3vw, 1.2rem);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+.accent {
+  display: block;
+  width: 68px;
+  height: 3px;
+  margin: 0.9rem 0;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #318bff, #a343f7);
+}
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.datePanel {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 100%;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #7776a32b;
+  border-radius: 15px;
+  background: #10122780;
+}
+.calendar {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: var(--color-muted);
+}
+.dates {
+  margin: 0;
+  font-size: 0.85rem;
+}
+.dates dt {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.dates dd {
+  margin: 0;
+  font-weight: 600;
+}
+.verifiedBadge {
+  flex-shrink: 0;
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  margin-top: 1rem;
-  padding: 0.4rem 0.9rem;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-small);
+  min-height: 44px;
+  padding: 0.4rem 1rem;
+  border: 1px solid #8262bf80;
+  border-radius: var(--radius-pill);
+  background: #11112680;
+  color: var(--color-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.verifiedIcon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: #327bff;
+}
+.openButton {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.4rem 1rem;
+  border: 1px solid #8262bf80;
+  border-radius: var(--radius-pill);
+  background: #11112680;
   color: var(--color-text);
   text-decoration: none;
   font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    border-color var(--motion-duration),
+    background var(--motion-duration);
 }
 .openButton:hover {
   border-color: var(--color-purple);
+  background: #34204d;
 }
-.dates {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem 2rem;
-  margin: 0.75rem 0 0;
-  font-size: 0.8rem;
-}
-.dates dt {
-  color: var(--color-muted);
-}
-.dates dd {
-  margin: 0.15rem 0 0;
-}
-@media (max-width: 600px) {
+@media (max-width: 1000px) {
   .credentials {
     grid-template-columns: 1fr;
+  }
+  .credentials li {
+    grid-template-columns: 104px minmax(0, 1fr);
+  }
+  .credentials h4 {
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 480px) {
+  .credentials li {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 0.75rem;
+    padding: 1.25rem 1rem;
+    border-radius: 20px;
+  }
+  .logo {
+    width: 76px;
+    height: 88px;
+  }
+  .logo::before {
+    inset: 5px;
+  }
+  .logo img {
+    width: 48px;
+    height: 48px;
+  }
+  .cardContent {
+    padding-left: 0.75rem;
+  }
+  .issuer {
+    font-size: 0.95rem;
+  }
+  .credentials h4 {
+    font-size: 1.05rem;
+  }
+  .issuerRow {
+    gap: 0.5rem;
+  }
+  .verifiedBadge {
+    gap: 0.25rem;
+    padding: 0.3rem 0.5rem;
+    font-size: 0.75rem;
+  }
+  .verifiedIcon {
+    width: 20px;
+    height: 20px;
+  }
+  .cardFooter {
+    gap: 0.5rem;
+  }
+  .openButton {
+    padding: 0.4rem 0.6rem;
+    font-size: 0.75rem;
+  }
+  .datePanel {
+    gap: 0.35rem;
+    padding: 0.4rem;
+  }
+}
+@media (max-width: 360px) {
+  .credentials li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .emblem {
+    justify-content: flex-start;
+  }
+  .cardContent {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+@media (max-width: 480px) {
+  .dates {
+    font-size: 0.75rem;
+  }
+  .calendar {
+    width: 20px;
+    height: 20px;
   }
 }

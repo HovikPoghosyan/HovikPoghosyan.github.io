@@ -18,7 +18,7 @@ export default function Hero({ profile }) {
         <p className={styles.summary}>{profile.summary}</p>
         <p className={styles.currentWork}>{profile.currentWork}</p>
         <div className={styles.actions}>
-          <a className={styles.primaryAction} href="#work">Explore my work <span aria-hidden="true">→</span></a>
+          <a className={styles.primaryAction} href="#experience">Explore my work <span aria-hidden="true">→</span></a>
           <a className={styles.secondaryAction} href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
           {/* {profile.cvUrl && <a className={styles.cvAction} href={profile.cvUrl} download>Download CV <span aria-hidden="true">↓</span></a>} */}
         </div>

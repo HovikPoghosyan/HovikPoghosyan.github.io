@@ -1,0 +1,32 @@
+.section { padding: 3rem 0; border-top: 1px solid var(--color-border); }
+.panel { padding: 1.75rem; border: 1px solid #76609f66; border-radius: 22px; background: linear-gradient(130deg, #0c101e, #090c18 60%, #120d21); }
+.header { padding-bottom: 1.5rem; }
+.eyebrow { margin-bottom: 0.75rem; color: var(--color-purple); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.block { padding: 1.4rem 0; border-top: 1px solid var(--color-border); }
+.block h3 { margin: 0 0 0.75rem; font-size: 1rem; line-height: 1.4; }
+.bio { color: var(--color-muted); font-size: 0.9rem; max-width: 100ch; }
+.meta { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; margin-top: 1rem; }
+.meta span { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--color-muted); font-size: 0.8rem; }
+.meta svg { width: 16px; height: 16px; color: #c1a0ff; flex-shrink: 0; }
+.highlights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin: 0; }
+.highlights > div { display: flex; flex-direction: column; align-items: flex-start; padding: 1rem; border-radius: 12px; background: #171c30; }
+.highlights svg { width: 20px; height: 20px; margin-bottom: 0.4rem; color: #c1a0ff; }
+.highlights dd { margin: 0; color: var(--color-text); font-size: 1.25rem; font-weight: 700; }
+.highlights dt { margin-top: 0.25rem; color: var(--color-muted); font-size: 0.8rem; }
+.stack { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.stack span { padding: 0.2rem 0.55rem; border: 1px solid #8b70bd45; border-radius: 7px; background: #211d36; color: var(--color-text); font-size: 0.85rem; font-weight: 600; }
+.education { display: grid; gap: 0.75rem; list-style: none; margin: 0; padding: 0; }
+.education li { padding: 1rem; border-radius: 12px; background: #171c30; }
+.educationHeading { display: flex; align-items: flex-start; gap: 0.75rem; }
+.educationIcon { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 8px; background: #ad74f51a; color: #ccb1ff; flex-shrink: 0; }
+.educationIcon svg { width: 22px; height: 22px; }
+.education h4 { margin: 0; font-size: 0.9rem; font-weight: 600; }
+.education p { color: var(--color-muted); font-size: 0.8rem; }
+.education .studyStatus { display: inline-block; margin-top: 0.65rem; padding: 0.1rem 0.5rem; border-radius: var(--radius-pill); background: #123e30; color: #78e6b1; font-size: 0.7rem; }
+.educationPeriod { margin-top: 0.5rem; }
+.languages { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.languages span { padding: 0.2rem 0.65rem; border-radius: var(--radius-pill); background: #252334; color: #e0d6f8; font-size: 0.75rem; }
+.personal { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin: 0; padding-top: 1.25rem; border-top: 1px solid var(--color-border); }
+.personal dt { color: var(--color-muted); font-size: 0.75rem; }
+.personal dd { margin: 0.2rem 0 0; font-size: 0.85rem; }
+@media (max-width: 600px) { .panel { padding: 1.1rem; border-radius: 18px; } .meta { gap: 0.65rem; } .highlights > div { padding: 0.85rem; } }

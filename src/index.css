@@ -20,13 +20,41 @@ a:focus-visible, button:focus-visible {
   outline: 3px solid var(--color-focus);
   outline-offset: 5px;
 }
-section[id], main[id] { scroll-margin-top: 7rem; }
-@media (max-width: 1000px) {
-  section[id], main[id] { scroll-margin-top: 10rem; }
-}
+/* Land below the actual sticky header and inside its active-section threshold. */
+section[id], main[id] { scroll-margin-top: calc(var(--header-height, 88px) + 16px); }
 ::selection { background: var(--color-blue); color: var(--color-text); }
+/* One heading treatment for every content section. */
+main section[id] h2[id] {
+  width: fit-content;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  color: var(--color-text);
+  background: linear-gradient(100deg, var(--color-text) 45%, var(--color-purple));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+main section[id] h2[id]::before {
+  content: '';
+  display: block;
+  width: 72px;
+  height: 3px;
+  margin-bottom: 1rem;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--color-blue), var(--color-purple));
+}
+@media (forced-colors: active) {
+  main section[id] h2[id] { background: none; -webkit-text-fill-color: CanvasText; }
+  main section[id] h2[id]::before { background: CanvasText; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    pointer-events: auto !important;
+  }
   *, *::before, *::after {
     animation: none !important;
     transition: none !important;

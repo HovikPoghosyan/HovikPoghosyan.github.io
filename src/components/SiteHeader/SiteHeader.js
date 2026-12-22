@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import styles from './SiteHeader.module.css';
 
 export default function SiteHeader({ initials, name, navigation, cvUrl }) {
@@ -6,11 +6,86 @@ export default function SiteHeader({ initials, name, navigation, cvUrl }) {
 
   const headerRef = useRef(null);
   const navigationRef = useRef(null);
+  const navigationId = useId();
+  const [menuCollapsed, setMenuCollapsed] = useState(false);
+
+  useEffect(() => {
+    let previousY = Math.max(0, window.scrollY);
+    let direction = 0;
+    let distance = 0;
+    let previousWidth = window.innerWidth;
+    const resetOnWidthChange = () => {
+      // Mobile address bars resize the viewport height during scrolling.
+      // Only a width change (rotation or a breakpoint change) resets the menu.
+      if (window.innerWidth === previousWidth) return;
+      previousWidth = window.innerWidth;
+      previousY = Math.max(0, window.scrollY);
+      direction = 0;
+      distance = 0;
+      setMenuCollapsed(false);
+    };
+    const followScroll = () => {
+      previousWidth = window.innerWidth;
+      // Clamp overscroll so a bounce at the page edges doesn't toggle the menu.
+      const maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      const y = Math.max(0, Math.min(window.scrollY, maxY));
+      const delta = y - previousY;
+      previousY = y;
+      if (window.innerWidth > 600 || y <= 48 || navigationRef.current?.contains(document.activeElement)) {
+        distance = 0;
+        direction = 0;
+        setMenuCollapsed(false);
+        return;
+      }
+      if (!delta) return;
+      const nextDirection = Math.sign(delta);
+      if (nextDirection !== direction) distance = 0;
+      direction = nextDirection;
+      distance += Math.abs(delta);
+      // Ignore small movements; only collapse after leaving the top of the page.
+      if (distance >= 24) {
+        setMenuCollapsed(direction > 0 && y > 96);
+        distance = 0;
+      }
+    };
+    window.addEventListener('scroll', followScroll, { passive: true });
+    window.addEventListener('resize', resetOnWidthChange);
+    return () => {
+      window.removeEventListener('scroll', followScroll);
+      window.removeEventListener('resize', resetOnWidthChange);
+    };
+  }, []);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    const previousHeight = root.style.getPropertyValue('--header-height');
+    const measureHeader = () => {
+      const header = headerRef.current;
+      const height = header?.getBoundingClientRect().height;
+      if (!height) return;
+      // The mobile menu floats below a stable bar. Reserve its full height
+      // whether visible or hidden, so animation never shifts the document.
+      const menuHeight = window.innerWidth <= 600 ? (navigationRef.current?.getBoundingClientRect().height || 0) : 0;
+      header.style.setProperty('--mobile-nav-height', `${menuHeight}px`);
+      root.style.setProperty('--header-height', `${height + menuHeight}px`);
+    };
+    measureHeader();
+    window.addEventListener('resize', measureHeader);
+    const observer = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measureHeader) : null;
+    if (observer && headerRef.current) observer.observe(headerRef.current);
+    if (observer && navigationRef.current) observer.observe(navigationRef.current);
+    return () => {
+      window.removeEventListener('resize', measureHeader);
+      observer?.disconnect();
+      if (previousHeight) root.style.setProperty('--header-height', previousHeight);
+      else root.style.removeProperty('--header-height');
+    };
+  }, []);
 
   useEffect(() => {
     const revealActiveLink = () => {
       const menu = navigationRef.current;
-      if (!menu || menu.scrollWidth <= menu.clientWidth) return;
+      if (menuCollapsed || !menu || menu.scrollWidth <= menu.clientWidth) return;
       const link = menu.querySelector('[aria-current="location"]');
       if (!link) return;
 
@@ -38,7 +113,7 @@ export default function SiteHeader({ initials, name, navigation, cvUrl }) {
     revealActiveLink();
     window.addEventListener('resize', revealActiveLink);
     return () => window.removeEventListener('resize', revealActiveLink);
-  }, [activeSection, navigation]);
+  }, [activeSection, navigation, menuCollapsed]);
 
   useEffect(() => {
     const sections = navigation
@@ -49,8 +124,9 @@ export default function SiteHeader({ initials, name, navigation, cvUrl }) {
     let frame = null;
     const updateActiveSection = () => {
       frame = null;
-      // Use the actual header height, including its wrapped mobile navigation.
-      const threshold = (headerRef.current?.getBoundingClientRect().bottom ?? 0) + 32;
+      // Keep section tracking consistent with the stable mobile anchor offset.
+      const menuHeight = window.innerWidth <= 600 ? (navigationRef.current?.getBoundingClientRect().height || 0) : 0;
+      const threshold = (headerRef.current?.getBoundingClientRect().bottom ?? 0) + menuHeight + 32;
       const orderedSections = sections
         .map(section => ({ ...section, top: section.element.getBoundingClientRect().top }))
         .sort((a, b) => a.top - b.top);
@@ -83,12 +159,12 @@ export default function SiteHeader({ initials, name, navigation, cvUrl }) {
   }, [navigation]);
 
   return (
-    <header ref={headerRef} className={styles.header}>
+    <header ref={headerRef} className={styles.header} data-menu-collapsed={menuCollapsed} onPointerEnter={event => { if (event.pointerType === 'mouse') setMenuCollapsed(false); }} onTouchStart={() => setMenuCollapsed(false)} onFocusCapture={() => setMenuCollapsed(false)}>
       <a className={styles.brand} href="#home" aria-label={`${name} — home`}>
         <span className={styles.monogram} aria-hidden="true">HP</span>
         {/* <span className={styles.brandName}>{name.split(' ')[0]}</span> */}
       </a>
-      <nav ref={navigationRef} aria-label="Main navigation" className={styles.navigation}>
+      <nav id={navigationId} ref={navigationRef} inert={menuCollapsed ? true : undefined} aria-label="Main navigation" className={styles.navigation}>
         {navigation.map(item => <a key={item.href} href={item.href} aria-current={activeSection === item.href ? 'location' : undefined}>{item.label}</a>)}
       </nav>
       {cvUrl ? <a className={styles.download} href={cvUrl} download>Download CV <span aria-hidden="true">↓</span></a> : <button className={styles.download} type="button" disabled title="CV file coming soon">Download CV <span aria-hidden="true">↓</span></button>}
